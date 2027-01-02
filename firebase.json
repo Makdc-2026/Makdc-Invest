@@ -1,0 +1,34 @@
+{
+  "hosting": {
+    "public": "frontend",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "redirects": [
+      { "source": "/super-admin-dashboard", "destination": "/super-admin", "type": 301 },
+      { "source": "/ceo-dashboard", "destination": "/ceo", "type": 301 },
+      { "source": "/manager-dashboard", "destination": "/manager", "type": 301 },
+      { "source": "/finance-dashboard", "destination": "/finance", "type": 301 },
+      { "source": "/sales-dashboard", "destination": "/sales", "type": 301 },
+      { "source": "/procurement-dashboard", "destination": "/procurement", "type": 301 },
+      { "source": "/engineer-dashboard", "destination": "/engineer", "type": 301 },
+      { "source": "/lawyer-dashboard", "destination": "/lawyer", "type": 301 },
+      { "source": "/staff-login", "destination": "/login", "type": 301 }
+    ],
+    "rewrites": [
+      { "source": "/super-admin", "destination": "/super-admin-dashboard.html" },
+      { "source": "/ceo", "destination": "/ceo-dashboard.html" },
+      { "source": "/manager", "destination": "/manager-dashboard.html" },
+      { "source": "/finance", "destination": "/finance-dashboard.html" },
+      { "source": "/sales", "destination": "/sales-dashboard.html" },
+      { "source": "/procurement", "destination": "/procurement-dashboard.html" },
+      { "source": "/engineer", "destination": "/engineer-dashboard.html" },
+      { "source": "/lawyer", "destination": "/lawyer-dashboard.html" },
+      { "source": "/login", "destination": "/staff-login.html" }
+    ]
+  }
+}

@@ -1,6 +1,22 @@
 # ================================================================
-# MAK DC INVESTMENT — CLEAN & SHORT EXECUTIVE ROUTES (NETLIFY)
+# MAK DC INVESTMENT — FULLSTACK NETLIFY CONFIG (FRONTEND + API)
 # ================================================================
+
+[build]
+  base = "."
+  publish = "frontend"
+  functions = "netlify/functions"
+  command = "cd backend && npm install && npx prisma generate"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["backend/prisma/**", "backend/node_modules/.prisma/**"]
+
+# 0. API Routes kwenda Backend Function (LAZIMA IWE JUU KABISA!)
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
 
 # 1. Redirect URLs ndefu za zamani kwenda fupi (301)
 [[redirects]]
@@ -115,6 +131,7 @@
   to = "/:splat"
   status = 301
   force = true
+
 [[redirects]]
   from = "/staff-manifest.json"
   to = "/staff-manifest.json"
