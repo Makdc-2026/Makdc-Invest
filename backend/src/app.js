@@ -25,7 +25,9 @@ app.use(cors({
         'http://localhost:5500',
         'http://127.0.0.1:5500',
         'https://makdcinvestments.co.tz',
-        'https://www.makdcinvestments.co.tz',
+        'https://makdcinvestments.co.tz',
+        'https://web.app',
+        'https://firebaseapp.com',
         process.env.FRONTEND_URL
     ].filter(Boolean),
     credentials: true
